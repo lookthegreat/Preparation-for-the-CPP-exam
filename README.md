@@ -875,8 +875,8 @@ start = time.time()
 print(999_999 in large_list)
 print(f"List time: {time.time() - start:.6f} sec")
 
-
 ---
+
 
 ### Питання 9. Порівняйте списки (list) та кортежі (tuple) у Python. Коли слід використовувати кожну структуру даних? Які переваги незмінності кортежів?
 
